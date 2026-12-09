@@ -10,8 +10,9 @@ npm.cmd install
 npm.cmd run dev
 ```
 
-- الواجهة: http://127.0.0.1:5173
+- الواجهة: http://localhost:3000
 - الخادم: http://127.0.0.1:8787
+- اختبار الوكيل المحلي: افتح http://localhost:3000/api/health للتأكد من أن الواجهة تصل إلى خادم Express. يتوقف Vite إذا كان المنفذ `3000` مشغولًا بدل الانتقال إلى منفذ آخر.
 - في PowerShell على Windows استخدم `npm.cmd` لتجاوز قيود تشغيل `npm.ps1`.
 
 ## الخادم

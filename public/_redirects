@@ -1,0 +1,3 @@
+/api     /__wajhati_api       200
+/api/*   /__wajhati_api/:splat 200
+/*       /index.html         200

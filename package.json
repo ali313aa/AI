@@ -47,6 +47,7 @@
     "package:desktop-all": "npm run build && electron-builder --win --x64 --mac --x64 --linux AppImage"
   },
   "dependencies": {
+    "@netlify/server": "^0.1.6",
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^13.2.0",
     "cors": "^2.8.6",
